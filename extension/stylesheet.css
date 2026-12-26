@@ -1,0 +1,21 @@
+/* Modified by Tiago Santos since 2026-11-25 (see NOTICE). */
+/* Space after each reading on the panel, except the last one. */
+.freon-panel-icon-label {
+    padding: 0 8px 0 0;
+}
+
+.freon-panel-icon-label:last-child {
+    padding-right: 0;
+}
+
+.freon-panel-no-icon-label {
+    padding: 0 4px;
+}
+
+.freon-device-heading {
+    font-weight: bold;
+}
+
+.freon-item-grouped {
+    padding-left: 1em;
+}

@@ -1,0 +1,181 @@
+# Modified by Tiago Santos since 2026-11-25 (see NOTICE).
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:13+0100\n"
+"PO-Revision-Date: 2020-05-31 11:53-0700\n"
+"Last-Translator: Bowie Chen <bowiechen@users.noreply.github.com>\n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.3\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: extension.js:318
+msgid " rpm"
+msgstr " rpm"
+
+#: extension.js:319
+msgid "V"
+msgstr "V"
+
+#: extension.js:320
+msgid "W"
+msgstr ""
+
+#: extension.js:322
+msgid "Average"
+msgstr "平均值"
+
+#: extension.js:322
+msgid "Maximum"
+msgstr "最大值"
+
+#: extension.js:361
+msgid ""
+"Please install lm_sensors.\n"
+"If this doesn't help, click here to report with your sensors output!"
+msgstr ""
+"請安裝 lm_sensors。\n"
+"如果沒有改進，點擊這裡並輸出您的感測器數據！"
+
+#: extension.js:367
+msgid "Please run sensors-detect as root."
+msgstr "請以 root 執行 sensors-detect。"
+
+#: extension.js:483
+msgid "Go to the Freon wiki"
+msgstr "到 Freon 的 wiki"
+
+#: extension.js:484
+msgid "Sensor Settings"
+msgstr "感測器設定"
+
+#: extension.js:497 prefs.js:81 prefs.js:92
+msgid "Temperature"
+msgstr ""
+
+#: extension.js:498 prefs.js:82 prefs.js:93
+msgid "Rotation Rate"
+msgstr ""
+
+#: extension.js:499 prefs.js:83 prefs.js:94
+msgid "Voltage"
+msgstr "電壓"
+
+#: prefs.js:33
+msgid "General"
+msgstr ""
+
+#: prefs.js:41
+msgid "Display Options"
+msgstr ""
+
+#: prefs.js:42
+msgid "Sensor Polling Interval"
+msgstr "更新速率（每秒）"
+
+#: prefs.js:43
+msgid "Center"
+msgstr "中"
+
+#: prefs.js:43
+msgid "Left"
+msgstr "左"
+
+#: prefs.js:43
+msgid "Panel Position"
+msgstr "面板位置"
+
+#: prefs.js:43
+msgid "Right"
+msgstr "右"
+
+#: prefs.js:44
+msgid "Index on Panel"
+msgstr ""
+
+#: prefs.js:45
+msgid "Show Icon on Panel"
+msgstr "在面板顯示圖示"
+
+#: prefs.js:46
+msgid "Temperature Unit"
+msgstr "溫度單位"
+
+#: prefs.js:47
+msgid "Show Temperature Unit"
+msgstr ""
+
+#: prefs.js:48
+msgid "Show Rotation Rate Unit"
+msgstr ""
+
+#: prefs.js:49
+msgid "Show Voltage Unit"
+msgstr ""
+
+#: prefs.js:50
+msgid "Show Power Unit"
+msgstr ""
+
+#: prefs.js:51
+msgid "Show Decimal Values"
+msgstr "顯示小數部分"
+
+#: prefs.js:52
+msgid "Show additional digits after decimal point"
+msgstr "顯示小數點後一位數"
+
+#: prefs.js:57
+msgid "Generic Sensor Providers"
+msgstr ""
+
+#: prefs.js:58
+msgid "Read sensors from lm-sensors"
+msgstr ""
+
+#: prefs.js:59
+msgid "Read sensors from liquidctl (v1.7.0+)"
+msgstr ""
+
+#: prefs.js:65
+msgid "GPU Sensor Providers"
+msgstr ""
+
+#: prefs.js:71
+msgid "Drive Sensor Providers"
+msgstr ""
+
+#: prefs.js:74
+msgid "Read drive sensors using smartctl from smartmontools"
+msgstr ""
+
+#: prefs.js:80
+msgid "Show Sensors"
+msgstr ""
+
+#: prefs.js:84
+msgid "Power"
+msgstr ""
+
+#: prefs.js:85
+msgid "Battery"
+msgstr ""
+
+#: prefs.js:90
+msgid "Group Items"
+msgstr ""
+
+#: prefs.js:91
+msgid "Show sensors of the same type in a submenu"
+msgstr ""
+
+#: prefs.js:131
+msgid "Read sensors using ipmi-sensors from FreeIPMI"
+msgstr ""

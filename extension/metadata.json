@@ -1,0 +1,10 @@
+{
+  "version": 68,
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "uuid": "freon@tiagosantosvdl.github.io",
+  "name": "Freon",
+  "description": "Shows CPU temperature, disk temperature, video card temperature, voltage and fan RPM (forked from xtranophilist/gnome-shell-extension-sensors)",
+  "settings-schema": "org.gnome.shell.extensions.freon",
+  "gettext-domain": "freon",
+  "url": "https://github.com/tiagosantosvdl/gnome-shell-extension-freon"
+}

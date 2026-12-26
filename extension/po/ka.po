@@ -1,0 +1,198 @@
+# Modified by Tiago Santos since 2026-11-25 (see NOTICE).
+msgid ""
+msgstr ""
+"Project-Id-Version: freon\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:13+0100\n"
+"PO-Revision-Date: 2026-02-23 15:55+0100\n"
+"Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: aticonfigUtil.js\n"
+"X-Poedit-SearchPath-1: bumblebeeNvidiaUtil.js\n"
+"X-Poedit-SearchPath-2: commandLineUtil.js\n"
+"X-Poedit-SearchPath-3: extension.js\n"
+"X-Poedit-SearchPath-4: freeipmiUtil.js\n"
+"X-Poedit-SearchPath-5: freonItem.js\n"
+"X-Poedit-SearchPath-6: hddtempUtil.js\n"
+"X-Poedit-SearchPath-7: liquidctlUtil.js\n"
+"X-Poedit-SearchPath-8: metadata.json\n"
+"X-Poedit-SearchPath-9: nvidiaUtil.js\n"
+"X-Poedit-SearchPath-10: nvmecliUtil.js\n"
+"X-Poedit-SearchPath-11: prefs.js\n"
+"X-Poedit-SearchPath-12: sensorsUtil.js\n"
+"X-Poedit-SearchPath-13: smartctlUtil.js\n"
+"X-Poedit-SearchPath-14: stylesheet.css\n"
+"X-Poedit-SearchPath-15: udisks2.js\n"
+"X-Poedit-SearchPath-16: schemas/"
+"org.gnome.shell.extensions.sensors.gschema.xml\n"
+
+#: extension.js:318
+msgid " rpm"
+msgstr " ბრ/წთ"
+
+#: extension.js:319
+msgid "V"
+msgstr "ვ"
+
+#: extension.js:320
+msgid "W"
+msgstr "ვტ"
+
+#: extension.js:322
+msgid "Average"
+msgstr "საშუალო"
+
+#: extension.js:322
+msgid "Maximum"
+msgstr "მაქსიმუმი"
+
+#: extension.js:361
+msgid ""
+"Please install lm_sensors.\n"
+"If this doesn't help, click here to report with your sensors output!"
+msgstr ""
+"დააყენეთ პაკეტი lm_sensors.\n"
+"თუ ამან არ გიშველათ, დააწკაპუნეთ აქ, რომ ბრძანების sensors გამოტანილი "
+"ინფორმაცია გამოგვიგზავნოთ!"
+
+#: extension.js:367
+msgid "Please run sensors-detect as root."
+msgstr "გაუშვით ბრძანება sensors-detect მომხმარებლით root."
+
+#: extension.js:483
+msgid "Go to the Freon wiki"
+msgstr "Freon-ის ვიკიზე გადასვლა"
+
+#: extension.js:484
+msgid "Sensor Settings"
+msgstr "სენსორის მორგება"
+
+#: extension.js:497 prefs.js:81 prefs.js:92
+msgid "Temperature"
+msgstr "ტემპერატურა"
+
+#: extension.js:498 prefs.js:82 prefs.js:93
+msgid "Rotation Rate"
+msgstr "ბრუნვის სიხშირე"
+
+#: extension.js:499 prefs.js:83 prefs.js:94
+msgid "Voltage"
+msgstr "ძაბვა"
+
+#: prefs.js:33
+msgid "General"
+msgstr ""
+
+#: prefs.js:41
+msgid "Display Options"
+msgstr "ჩვენების მორგება"
+
+#: prefs.js:42
+msgid "Sensor Polling Interval"
+msgstr "სენსორებიდან გამოთხოვა ყოველ (წმ)"
+
+#: prefs.js:43
+msgid "Center"
+msgstr "ცენტრი"
+
+#: prefs.js:43
+msgid "Left"
+msgstr "მარცხენა"
+
+#: prefs.js:43
+msgid "Panel Position"
+msgstr "მდებარეობა პანელზე"
+
+#: prefs.js:43
+msgid "Right"
+msgstr "მარჯვენა"
+
+#: prefs.js:44
+msgid "Index on Panel"
+msgstr "ინდექსი პანელზე"
+
+#: prefs.js:45
+msgid "Show Icon on Panel"
+msgstr "ხატულას ჩვენება პანელზე"
+
+#: prefs.js:46
+msgid "Temperature Unit"
+msgstr "ტემპერატური ერთეული"
+
+#: prefs.js:47
+msgid "Show Temperature Unit"
+msgstr "ტემპერატურის ერთეულის ჩვენება"
+
+#: prefs.js:48
+msgid "Show Rotation Rate Unit"
+msgstr "ბრუნვის სიხშირის ერთეულის ჩვენება"
+
+#: prefs.js:49
+msgid "Show Voltage Unit"
+msgstr "ძაბვის ერთეულის ჩვენება"
+
+#: prefs.js:50
+msgid "Show Power Unit"
+msgstr "სიმძლავრის ერთეულის ჩვენება"
+
+#: prefs.js:51
+msgid "Show Decimal Values"
+msgstr "წილადი მნიშვნელობების ჩვენება"
+
+#: prefs.js:52
+msgid "Show additional digits after decimal point"
+msgstr "დამატებითი ციფრების ჩვენება წილადის წერტილის შემდეგ"
+
+#: prefs.js:57
+msgid "Generic Sensor Providers"
+msgstr "ზოგადი სენსორის მომწოდებლები"
+
+#: prefs.js:58
+msgid "Read sensors from lm-sensors"
+msgstr "სენსორების წაკითხვა lm-sensors-იდან"
+
+#: prefs.js:59
+msgid "Read sensors from liquidctl (v1.7.0+)"
+msgstr "სენსორების წაკითხვა liquidctl-დან (სჭირდება v1.7.0, ან უფრო ახალი)"
+
+#: prefs.js:65
+msgid "GPU Sensor Providers"
+msgstr "GPU-ის სენსორის მომწოდებლები"
+
+#: prefs.js:71
+msgid "Drive Sensor Providers"
+msgstr "დისკის სენსორის მომწოდებლები"
+
+#: prefs.js:74
+msgid "Read drive sensors using smartctl from smartmontools"
+msgstr "დისკის სენსორების წაკითხვა smartctl-ით პაკეტიდან smartmontools"
+
+#: prefs.js:80
+msgid "Show Sensors"
+msgstr "სენსორების ჩვენება"
+
+#: prefs.js:84
+msgid "Power"
+msgstr "კვება"
+
+#: prefs.js:85
+msgid "Battery"
+msgstr ""
+
+#: prefs.js:90
+msgid "Group Items"
+msgstr "ელემენტების დაჯგუფება"
+
+#: prefs.js:91
+msgid "Show sensors of the same type in a submenu"
+msgstr ""
+
+#: prefs.js:131
+msgid "Read sensors using ipmi-sensors from FreeIPMI"
+msgstr "სენსორების წაკითხვა ipmi-sensors-ის გამოყენებით FreeIPMI-დან"

@@ -1,3 +1,8 @@
 *.zip
-freon@UshakovVasilii_Github.yahoo.com/schemas/gschemas.compiled
-freon@UshakovVasilii_Github.yahoo.com/po/
+*.mo
+!extension/locale/**/*.mo
+gschemas.compiled
+node_modules/
+_build/
+dist/
+__pycache__/

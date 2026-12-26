@@ -1,0 +1,16 @@
+Freon, modified version
+
+This is a modified version of Freon,
+https://github.com/UshakovVasilii/gnome-shell-extension-freon,
+by UshakovVasilii and contributors, itself based on gnome-shell-extension-sensors,
+https://github.com/xtranophilist/gnome-shell-extension-sensors.
+
+Modified by Tiago Santos since 2026-11-25, starting from upstream commit
+d65439f of 2026-09-19.
+Source files changed from the original carry a line with the date of their first
+change.
+
+Licensed under the GNU General Public License, version 2; see LICENSE. The icons in
+icons/material-icons, Copyright (c) 2014 Austin Andrews
+(http://materialdesignicons.com/), are licensed under the SIL Open Font License
+1.1; see the LICENSE file there.
